@@ -13,7 +13,7 @@ Your relay sits between the main server and your LLM provider. The main server s
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/tfyn-relay.git
+git clone https://github.com/somethreshold/tfyn-relay.git
 cd tfyn-relay
 npm install
 ```
